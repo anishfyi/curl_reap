@@ -251,7 +251,7 @@ With thanks to the projects whose ideas this builds on:
 - **Scrapling** and **parsel**, for self-healing selectors and css/xpath ergonomics.
 - **curl-impersonate** by lwthiker, the original browser-TLS-for-curl project.
 
-Built with AI hands: co-developed with **ox-alpha**, an AI agent whose makers keep their name off the label (the mystery lab), alongside the claude-work and codex agents, fanned out and judged via **kestrel-cli**. Made with the help of AI, on Anish's machine, for a freer web.
+Built with AI hands: co-developed with **ox-alpha**, an AI agent whose makers keep their name off the label (the mystery lab), alongside the claude-work and codex agents, fanned out and judged by Velofy's multi-agent harness, now part of [Dexter](https://dexter.velofy.co/). Made with the help of AI, on Anish's machine, for a freer web.
 
 ## License
 
