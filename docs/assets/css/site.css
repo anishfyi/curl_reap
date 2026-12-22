@@ -2,7 +2,7 @@
    This block and the end of the file belong to curlreap.velofy.co; the middle is shared by the Velofy tool sites. */
 :root{--h:295;--accent-l:oklch(50% .19 292);--accent-d:oklch(79% .125 300)}
 
-/* The shared look of the Velofy tool sites: glep, terbium, curl_reap and Trove. One centre line, one stage, one accent.
+/* The shared look of the Velofy tool sites: glep, terbium, curl_reap, Querion and Trove. One centre line, one stage, one accent.
    Each site sets --h (its hue) and its accent steps in the block above this one; everything else is the same file. */
 @font-face{font-family:'Onest';src:url('/fonts/onest.woff2') format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'Commit Mono';src:url('/fonts/commit-mono.woff2') format('woff2');font-weight:400;font-display:swap}
@@ -34,6 +34,7 @@ body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 
 h1,h2,h3,p,dl,dd,ol,ul,figure,pre,table{margin:0;padding:0}ol,ul{list-style:none}
 h1,h2,h3{font-weight:600;text-wrap:balance;overflow-wrap:break-word;min-width:0}
 p{text-wrap:pretty}
+.head p,.under{text-wrap:balance}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
 a:hover{color:var(--accent)}
 button,input,select{font:inherit;letter-spacing:inherit;color:inherit}
