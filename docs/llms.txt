@@ -1,7 +1,35 @@
 # curl_reap
 
-> The curl_reap documentation moved to https://velofy.co/curl_reap/
+> curl_reap is a Python library and command for fetching, parsing and crawling web pages. It opens connections with a recorded browser’s first message, relocates saved elements after a redesign, and crawls with throttling and page limits. It does not solve CAPTCHAs, bypass logins or paywalls, or fight dedicated bot protection.
 
-Docs: https://velofy.co/curl_reap/
-Page index: https://velofy.co/curl_reap/docs-index/
-Source: https://github.com/anishfyi/curl_reap
+Install: `pip install curl_reap`. Free, MIT licence, made by Velofy.
+
+## Documentation
+
+- [Overview](https://velofy.co/curl_reap/)
+- [Python API reference](https://velofy.co/curl_reap/api-reference/)
+- [Caching and downloads](https://velofy.co/curl_reap/caching-and-downloads/)
+- [Changelog](https://velofy.co/curl_reap/changelog/)
+- [Command line](https://velofy.co/curl_reap/cli/)
+- [CLI reference](https://velofy.co/curl_reap/cli-reference/)
+- [Crawling](https://velofy.co/curl_reap/crawling/)
+- [Geocoding](https://velofy.co/curl_reap/geocoding/)
+- [How it works](https://velofy.co/curl_reap/how-it-works/)
+- [HTTP/2](https://velofy.co/curl_reap/http2/)
+- [Impersonation targets](https://velofy.co/curl_reap/impersonation-targets/)
+- [Installation](https://velofy.co/curl_reap/installation/)
+- [JavaScript rendering](https://velofy.co/curl_reap/javascript-rendering/)
+- [Private job service](https://velofy.co/curl_reap/job-service/)
+- [Pipelines](https://velofy.co/curl_reap/pipelines/)
+- [Quickstart](https://velofy.co/curl_reap/quickstart/)
+- [Responsible use and legal notes](https://velofy.co/curl_reap/responsible-use/)
+- [Selectors and self-healing](https://velofy.co/curl_reap/selectors/)
+- [Sessions, retries, proxies and cookies](https://velofy.co/curl_reap/sessions/)
+- [Structured extraction](https://velofy.co/curl_reap/structured-extraction/)
+- [Transport and impersonation profiles](https://velofy.co/curl_reap/transport-and-profiles/)
+- [Troubleshooting and limits](https://velofy.co/curl_reap/troubleshooting/)
+- [WebSocket](https://velofy.co/curl_reap/websocket/)
+
+## Source
+
+- [anishfyi/curl_reap](https://github.com/anishfyi/curl_reap)
