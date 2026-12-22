@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://curlreap.velofy.co/sitemap.xml

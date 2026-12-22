@@ -14,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="https://curlreap.velofy.co/">Website</a> ·
   <a href="https://velofy.co/curl_reap/">Documentation</a> ·
   <a href="https://velofy.co/curl_reap/quickstart/">Quickstart</a> ·
   <a href="https://github.com/anishfyi/curl_reap/blob/main/CHANGELOG.md">Changelog</a> ·
