@@ -22,7 +22,7 @@ for (const list of document.querySelectorAll('[role=tablist]')) {
     for (const x of tabs) {
       const on = x === t;
       x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
-      const panel = document.getElementById(x.getAttribute('aria-controls'));
+      const id = x.getAttribute('aria-controls'), panel = tabs.some(y => y !== x && y.getAttribute('aria-controls') === id) ? null : document.getElementById(id);
       if (panel) panel.hidden = !on;
     }
     if (focus) t.focus();
@@ -30,7 +30,7 @@ for (const list of document.querySelectorAll('[role=tablist]')) {
   };
   list.addEventListener('click', e => { const t = e.target.closest('[role=tab]'); if (t) pick(t) });
   list.addEventListener('keydown', e => {
-    const step = {ArrowRight: 1, ArrowLeft: -1}[e.key];
+    const step = {ArrowRight: 1, ArrowLeft: -1, ...(list.getAttribute('aria-orientation') === 'vertical' && {ArrowDown: 1, ArrowUp: -1})}[e.key];
     if (step) { e.preventDefault(); pick(tabs[(tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length], true) }
   });
 }
